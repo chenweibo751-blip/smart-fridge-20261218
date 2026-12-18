@@ -66,7 +66,11 @@ def output_dir() -> Path:
 
 
 def main() -> None:
-    """Validate the text, write it out, and print it."""
+    """Validate the text, write it out, and print it.
+
+    Revision: the whispered plea lands last, right before the
+    group-chat reveal, so the punchline closes the sentence.
+    """
     text = validate(ENTRY)
     destination = output_dir()
     destination.mkdir(parents=True, exist_ok=True)
